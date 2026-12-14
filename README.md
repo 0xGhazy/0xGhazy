@@ -50,6 +50,6 @@ This mindset pushes me to break things down, rebuild them better, and deeply und
 
 <p align="center">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xGhazy&theme=tokyo-night&area=true&hide_border=true" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xGhazy&theme=tokyo-night&area=true&hide_border=true" />
   </a>
 </p>
