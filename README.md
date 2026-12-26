@@ -49,7 +49,9 @@ This mindset pushes me to break things down, rebuild them better, and deeply und
 </p> -->
 
 <p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xGhazy&theme=github-compact&area=true&hide_border=true" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="0xGhazy 3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
 </p>
